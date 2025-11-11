@@ -3,6 +3,7 @@
 // @version      1.0
 // @description  Shows progress on discussion assignments in IvyLearn
 // @author       j01t3d
+// @namespace    https://github.com/j01t3d/ivylearn-discussion-progress
 // @match        https://ivylearn.ivytech.edu/courses/*/assignments
 // @grant        GM_xmlhttpRequest
 // @connect      ivylearn.ivytech.edu
